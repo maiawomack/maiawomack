@@ -7,7 +7,6 @@ University of Washington, Seattle · CS ‘29 · open to internships
 
 # ABOUT ME:
 - I’m currently a CS student at the University of Washington focused on robotics, systems, and human-centered technology.<br>
-- Right now I’m building a Robotic Dog Companion with custom circuitry, embedded systems, and physical prototyping.<br>
 - I’m looking to collaborate on robotics, embedded systems, or open-source hardware/software projects.<br>
 
 ---
@@ -32,7 +31,6 @@ University of Washington, Seattle · CS ‘29 · open to internships
 
 ## robotics + embedded systems
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 ![Embedded Systems](https://img.shields.io/badge/embedded-systems-black?style=for-the-badge)
 ![CAD](https://img.shields.io/badge/CAD%20%2F%203D%20Printing-grey?style=for-the-badge)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -83,7 +81,7 @@ Data pipeline analyzing global compensation trends using R and SQL. Focus on rol
 ## highlights & numbers
 * 3x intern across logistics and analytics startups — shipped backend + data systems work
 * $2M+ in transactions and utility deposits processed securely
-* 25k+ media impressions through Husky Robotics communications work
+* 100k+ media impressions through Husky Robotics communications work
 * 2x FTC Innovate Award winner
 
 ---
