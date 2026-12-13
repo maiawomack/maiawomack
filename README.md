@@ -1,7 +1,7 @@
 # ✨ MAIA WOMACK ✨
 *builder ── robotics engineer ── communicator*
 
-University of Washington, Seattle · CS ‘29 · open to internships
+University of Washington, Seattle · CS · open to internships
 
 ---
 
